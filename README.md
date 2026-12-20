@@ -12,14 +12,27 @@ Grid: 24x24 cells, 9 colors (including the background).
 ## GUI Library
 Raylib (C++)
 
-## How to build
-```
-g++ PF_GUI_Card.cpp -o PF_GUI_Card.exe -I<path to raylib include> -L<path to raylib lib> -lraylib -lopengl32 -lgdi32 -lwinmm -static
+## How to Build
+
+**Requirements:** MinGW-w64 (UCRT64) and Raylib 6.2.
+
+Open the terminal in the project directory and execute:
+
+```bash
+g++ PF_GUI_Card.cpp -o PF_GUI_Card.exe -IC:/msys64/ucrt64/include -LC:/msys64/ucrt64/lib -lraylib -lopengl32 -lgdi32 -lwinmm
 ```
 
-## How to run
-Double-click `PF_GUI_Card.exe`, or run `.\PF_GUI_Card.exe` in a terminal.
-Press **S** inside the window to save a screenshot.
+*Note: Adjust the include and library paths according to your local Raylib installation.*
+
+## How to Run
+
+Execute the following command:
+
+```powershell
+.\PF_GUI_Card.exe
+```
+
+**Note:** Keep all required runtime DLL files in the same directory as the executable. Raylib and its required runtime dependencies must be available to run the program.
 
 ## Files
 - `PF_GUI_Card.cpp`: source code
