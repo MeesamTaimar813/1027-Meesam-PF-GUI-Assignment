@@ -67,7 +67,7 @@ string cardTheme   = "Garmi di Ronaq";
 string studentName = "Meesam Taimar";
 string rollNo      = "260201027";
 string section     = "CS-7b";
-string cardLabel   = "Programing Faundamentals";
+string cardLabel   = "Programming Faundamentals";
 
 // ---------------------------------------------------------------------------
 //  STEP 5 : turn a color code into a real color using a switch

@@ -5,7 +5,7 @@
 **Section:** CS-7b
 
 ## Artwork
-"Triple Scoop Delight": a three-scoop ice cream cone (strawberry, vanilla, chocolate)
+"kolfi khoye wali": a three-scoop ice cream cone (strawberry, vanilla, chocolate)
 on a waffle cone, with 6 candy sprinkles on top.
 Grid: 24x24 cells, 9 colors (including the background).
 
